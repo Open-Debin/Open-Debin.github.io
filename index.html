@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f8ff">
+  <meta name="description" content="孟锝斌（Debin Meng），伦敦玛丽女王大学计算机科学博士生。研究生成模型的可控性、多样性、多模态学习与模型评估。">
+  <meta property="og:title" content="孟锝斌 · Debin Meng">
+  <meta property="og:description" content="计算机视觉、扩散模型、图像与视频生成。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://open-debin.github.io/">
+  <link rel="canonical" href="https://open-debin.github.io/">
+  <title>孟锝斌 · Debin Meng | 学术主页</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css?v=159c82c3869e">
+  <script>
+    try {
+      const params = new URLSearchParams(location.search);
+      const lang = params.get('lang') || localStorage.getItem('debin-language') || 'zh';
+      document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
+      if (localStorage.getItem('debin-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch (_) {}
+  </script>
+  <script src="assets/data.js?v=b319bc9bb674" defer></script>
+  <script src="assets/visitor-map.js?v=15a5e5e9962a" defer></script>
+  <script src="assets/app.js?v=9f1f01004df5" defer></script>
+</head>
+<body>
+  <div class="campus-sides" aria-hidden="true">
+    <figure class="campus-side campus-side--qmul">
+      <div class="campus-side-image"><img data-campus-photo="qmul" alt="" width="2490" height="2815" decoding="async"></div>
+      <figcaption>
+        <div class="campus-lockup campus-lockup--qmul">
+          <div class="qmul-brand-row">
+            <img class="campus-wordmark" id="campus-qmul-wordmark" alt="" width="1400" height="300">
+            <div class="qmul-compact-inline">
+              <div class="campus-compact-brand"><img data-campus-emblem="QM" alt="" width="40" height="40"><strong data-campus-label="QM">玛丽女王</strong></div>
+              <div class="qmul-year-slot"><span class="campus-year-art"><img src="assets/institutions/qmul-est-1785.png" alt="" width="1208" height="218"></span></div>
+            </div>
+          </div>
+        </div>
+      </figcaption>
+    </figure>
+    <figure class="campus-side campus-side--ucas">
+      <div class="campus-side-image"><img data-campus-photo="ucas" alt="" width="1024" height="1536" decoding="async"></div>
+      <figcaption>
+        <div class="campus-lockup">
+          <img class="campus-wordmark" id="campus-ucas-wordmark" alt="" width="762" height="160">
+          <div class="campus-compact-brand"><img data-institution-logo="UCAS" alt="" width="40" height="40"><strong data-campus-label="UCAS">国科大</strong></div>
+        </div>
+      </figcaption>
+    </figure>
+  </div>
+  <a class="skip-link" href="#main">跳至正文 / Skip to content</a>
+  <header class="topbar">
+    <nav class="nav-wrap" aria-label="主要导航">
+      <a class="brand" href="#about" aria-label="孟锝斌 · Debin Meng">
+        <span class="brand-mark">dm<span>.</span></span><span>Debin Meng</span>
+      </a>
+      <div class="nav-links" id="nav-links"></div>
+      <div class="nav-actions">
+        <div class="language-switch" role="group" aria-label="Website language / 网页语言">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a17 17 0 0 1 0 18 17 17 0 0 1 0-18Z"/></svg>
+          <button type="button" data-language="zh" lang="zh-CN" title="切换至中文主页" aria-label="切换至中文主页" aria-pressed="true">中文</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" data-language="en" lang="en" title="View this page in English" aria-label="View this page in English" aria-pressed="false">English</button>
+        </div>
+        <button type="button" class="icon-button theme-switch" aria-label="切换深浅色" id="theme-switch">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.1A9 9 0 0 1 10.9 3.2 9 9 0 1 0 20.8 13.1Z"/></svg>
+        </button>
+        <button type="button" class="icon-button menu-switch" id="menu-switch" aria-expanded="false" aria-controls="nav-links" aria-label="打开导航">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <div class="page-layout">
+    <aside class="sidebar" aria-label="个人资料">
+      <div class="profile-card card" id="profile"></div>
+      <div class="sidebar-note" id="sidebar-note"></div>
+    </aside>
+    <main id="main" class="main-content">
+      <section class="card about-card" id="about" aria-labelledby="about-heading"></section>
+      <section class="card" id="research" aria-labelledby="research-heading"></section>
+      <section class="card" id="news" aria-labelledby="news-heading"></section>
+      <section class="card publications-card" id="publications" aria-labelledby="publications-heading"></section>
+      <section class="card" id="experience" aria-labelledby="experience-heading"></section>
+      <section class="card" id="education" aria-labelledby="education-heading"></section>
+      <section class="card" id="teaching" aria-labelledby="teaching-heading"></section>
+      <section class="card" id="service" aria-labelledby="service-heading"></section>
+      <section class="card" id="skills" aria-labelledby="skills-heading"></section>
+      <section class="card" id="honors" aria-labelledby="honors-heading"></section>
+      <section class="card beyond-card" id="beyond" aria-labelledby="beyond-heading"></section>
+      <section class="card visitor-card" id="visitors" aria-labelledby="visitors-heading"></section>
+      <footer class="footer" id="footer"></footer>
+    </main>
+  </div>
+  <button class="back-top icon-button" type="button" id="back-top" aria-label="返回顶部" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 14 6-6 6 6"/></svg>
+  </button>
+  <noscript><div class="noscript">请启用 JavaScript 查看完整主页，或直接下载 <a href="files/CV_Debin_Meng_CN.pdf">中文简历</a>。</div></noscript>
+</body>
+</html>
