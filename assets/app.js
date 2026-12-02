@@ -9,8 +9,8 @@
     "width": 1024,
     "height": 1536,
     "focus": "41%",
-    "top": "-45%",
-    "displayHeight": "150%"
+    "top": "-65%",
+    "displayHeight": "175%"
   },
   "qmul": {
     "file": "qmul-clock-lawn.jpeg",
