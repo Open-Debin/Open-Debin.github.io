@@ -26,7 +26,7 @@ window.DEBIN_DATA = {
     "about": [
       {
         "zh": "我是伦敦玛丽女王大学计算机科学博士生，研究计算机视觉与图像生成，早期研究涉及面部表情理解与面部驱动。",
-        "en": "I am a Computer Science PhD candidate at Queen Mary University of London, researching computer vision and image generation. My earlier work covered facial expression understanding and facial animation."
+        "en": "I am a Computer Science PhD candidate at Queen Mary University of London, researching computer vision and image generation. My earlier work covered multimodal affective understanding and facial animation."
       },
       {
         "zh": "我具备独立开展科研的能力。博士期间自主确定研究方向、规划研究主线，提出并主导三个博士研究课题，涵盖各项目的构思、方法设计、算法实现、实验设计与验证及进度管理；主动为各项目寻找合作者。博士阶段第一作者论文主要由本人撰写与修改。",
@@ -34,7 +34,7 @@ window.DEBIN_DATA = {
       },
       {
         "zh": "我具备全英文环境下的工作能力，拥有四年英语工作经历。在覆盖12个国家的欧洲地平线 RAIDO 项目中，以英语开展日常协作，并代表 QMUL 在项目年度全体会议上汇报研究进展；同时具有四年英文课程助教经历，用英语解答国际学生问题。",
-        "en": "I work effectively in English, with four years of work experience in English. Within RAIDO, a Horizon Europe project spanning 12 countries, I collaborate in English and present research progress on behalf of QMUL at annual plenary meetings. I also have four years’ experience assisting English-taught courses and answering international students’ questions in English."
+        "en": ""
       }
     ],
     "advisors": [
@@ -158,7 +158,7 @@ window.DEBIN_DATA = {
         "date": "2026.11",
         "title": {
           "zh": "首个个人学术主页与中文简历上线",
-          "en": "Launched my first academic homepage and Chinese CV"
+          "en": "Launched my first academic website and Chinese CV"
         },
         "emphasis": {
           "zh": [
@@ -166,7 +166,7 @@ window.DEBIN_DATA = {
             "中文简历"
           ],
           "en": [
-            "academic homepage",
+            "first academic website",
             "Chinese CV"
           ]
         }

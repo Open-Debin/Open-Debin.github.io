@@ -194,7 +194,7 @@
     };
     document.querySelector('#about').innerHTML = `
       <h2 class="intro-eyebrow" id="about-heading">${icon('spark')}${t.intro}</h2>
-      ${profile.about.map(aboutParagraph).join('')}
+      ${profile.about.filter(item => local(item)?.trim()).map(aboutParagraph).join('')}
       <p class="advisor-line">${t.advisors}${profile.advisors.map(a => external(a.url, escape(a.name))).join(language === 'zh' ? '、' : ' &amp; ')}</p>`;
   }
 
