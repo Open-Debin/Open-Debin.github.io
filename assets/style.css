@@ -408,7 +408,7 @@ html[data-theme="dark"] .authorship { background: #482b31; color: #f7b5b4; }
 .entry-desc, .education-details, .beyond-intro { font-size: 16px; }
 .research-item h3, .news-title, .entry-title { font-size: 16px; }
 .profile-email, .social-links a, .cv-other, .keyword,
-.filter-button, .paper-link, .entry-period, .entry-role,
+.filter-button, .entry-period, .entry-role,
 .entry-location, .service-tags span, .teaching-row,
 .skill-item h3, .skill-item p, .award-year, .award-item h3,
 .award-item p, .more-awards > summary, .research-link { font-size: 14px; }
