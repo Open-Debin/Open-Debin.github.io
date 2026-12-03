@@ -34,7 +34,7 @@
   const validFilters = new Set(['selected', 'all', 'generation', 'evaluation', 'learning', 'affect']);
   let language = document.documentElement.lang === 'en' ? 'en' : 'zh';
   let filter = 'selected';
-  let sectionObserver;
+  let navigationFrame = 0;
   let cleanupNews = () => {};
 
   const strings = {
@@ -364,16 +364,38 @@
     document.querySelector('#theme-switch').setAttribute('aria-label', t.theme);
     document.querySelector('#menu-switch').setAttribute('aria-label', t.menu);
     document.querySelector('#back-top').setAttribute('aria-label', t.top);
-    if (sectionObserver) sectionObserver.disconnect();
-    sectionObserver = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          document.querySelectorAll('[data-nav]').forEach(link => link.classList.toggle('is-active', link.dataset.nav === entry.target.id));
-        }
-      });
-    }, { rootMargin: '-15% 0px -65% 0px', threshold: 0 });
-    ids.forEach(id => sectionObserver.observe(document.getElementById(id)));
+    scheduleNavigationUpdate();
   }
+
+  function updateNavigation() {
+    navigationFrame = 0;
+    const headerHeight = document.querySelector('.topbar').offsetHeight;
+    document.documentElement.style.setProperty('--header-height', `${headerHeight}px`);
+    const links = [...document.querySelectorAll('[data-nav]')];
+    // Follow the section at the reading line, including long sections and gaps.
+    const readingLine = headerHeight + Math.min(110, window.innerHeight * .12);
+    let active = links[0]?.dataset.nav;
+    for (const link of links) {
+      if (document.getElementById(link.dataset.nav).getBoundingClientRect().top <= readingLine) {
+        active = link.dataset.nav;
+      }
+    }
+    for (const link of links) {
+      const selected = link.dataset.nav === active;
+      link.classList.toggle('is-active', selected);
+      if (selected) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+  }
+
+  function scheduleNavigationUpdate() {
+    if (!navigationFrame) navigationFrame = requestAnimationFrame(updateNavigation);
+  }
+
+  window.addEventListener('scroll', scheduleNavigationUpdate, { passive: true });
+  window.addEventListener('resize', scheduleNavigationUpdate, { passive: true });
+  new ResizeObserver(scheduleNavigationUpdate).observe(document.querySelector('.topbar'));
+  new ResizeObserver(scheduleNavigationUpdate).observe(document.querySelector('.main-content'));
 
   function render() {
     document.documentElement.lang = language === 'zh' ? 'zh-CN' : 'en';
