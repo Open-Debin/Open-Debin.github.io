@@ -620,16 +620,16 @@ html[lang="en"] .profile-names .profile-name { font-size: 26px; letter-spacing: 
 .news-scroll .news-item { padding-bottom: 22px; }
 
 /* Keep the theme toggle legible as a secondary navigation control. */
-.theme-switch { width: 38px; height: 38px; flex-shrink: 0; margin-left: 6px; background: #46566c; border: 1px solid #728096; color: #efdd9c; transition: background-color .15s ease, border-color .15s ease, color .15s ease; }
+.theme-switch { width: 38px; height: 38px; flex-shrink: 0; margin-left: 6px; background: #e7edf4; border: 1px solid #b7c5d6; color: #a58b4d; transition: background-color .15s ease, border-color .15s ease, color .15s ease; }
 .theme-switch svg { width: 21px; height: 21px; stroke-width: 2; }
-.theme-switch svg path { fill: currentColor; }
-.theme-switch:hover { background: #526279; border-color: #8794a6; color: #f7e9bd; }
+.theme-switch svg path { fill: #efdd9c; stroke: #a58b4d; stroke-width: 1.2; }
+.theme-switch:hover { background: #dce5ef; border-color: #9eafc4; color: #a58b4d; }
 .theme-switch:focus-visible { outline: 3px solid #8db9ff; outline-offset: 3px; }
-html[data-theme="dark"] .theme-switch { background: #c8d6df; border-color: #a9bdcc; color: #987632; }
-html[data-theme="dark"] .theme-switch svg { width: 26px; height: 26px; stroke: #987632; stroke-width: 1.8; }
-html[data-theme="dark"] .theme-switch svg circle { fill: #efcf7e; stroke: #987632; }
-html[data-theme="dark"] .theme-switch svg path { fill: none; stroke: #987632; }
-html[data-theme="dark"] .theme-switch:hover { background: #d6e0e7; border-color: #bbccd7; color: #987632; }
+html[data-theme="dark"] .theme-switch { background: #536477; border-color: #8191a3; color: #e8d18e; }
+html[data-theme="dark"] .theme-switch svg { width: 26px; height: 26px; stroke: #e8d18e; stroke-width: 1.8; }
+html[data-theme="dark"] .theme-switch svg circle { fill: #e8d18e; stroke: #e8d18e; }
+html[data-theme="dark"] .theme-switch svg path { fill: none; stroke: #e8d18e; }
+html[data-theme="dark"] .theme-switch:hover { background: #607287; border-color: #98a7b8; color: #e8d18e; }
 @media (max-width: 650px) { .theme-switch { width: 36px; height: 36px; margin-left: 2px; } }
 
 /* Group language and CV access directly under the profile name. */
@@ -679,3 +679,8 @@ html[data-theme="dark"] img[data-institution-logo="QM"],
 html[data-theme="dark"] img[data-campus-emblem="QM"] { filter: drop-shadow(0 0 2px rgb(239 221 156 / 14%)); }
 html[data-theme="dark"] .campus-side--qmul figcaption { opacity: .80; filter: saturate(.75); }
 html[data-theme="dark"] .teaching-school-heading .institution-mark[data-logo="UCL"] { background: rgb(20 24 31 / 32%); border-color: rgb(239 221 156 / 20%); }
+
+/* Mark recorded visits in regions omitted by the simplified world polygons. */
+.visitor-small-regions circle { fill: #2d6bd5; stroke: #fff; stroke-width: 1; }
+.visitor-small-regions text { fill: #334b63; font: 600 10px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; stroke: #f4f8ff; stroke-width: 3px; paint-order: stroke; }
+html[data-theme="dark"] .visitor-small-regions text { fill: #f0ede8; stroke: #414b5a; }
