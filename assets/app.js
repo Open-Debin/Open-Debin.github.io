@@ -293,9 +293,9 @@
         return `<article class="paper" id="paper-${p.id}">${figure}<div>
           <h3 class="paper-title">${external(p.publication || p.arxiv || p.paper, escape(p.title))}</h3>
           <p class="paper-authors">${authors}</p>
-          <div class="paper-meta"><span class="venue">${escape(p.venue)}</span><span class="authorship">${text(p.role)}</span></div>
+          <div class="paper-meta"><div class="paper-badges"><span class="venue">${escape(p.venue)}</span><span class="authorship">${text(p.role)}</span></div>
+          <div class="paper-links">${p.publication ? external(p.publication, `${icon('book')}${publicationLabel}`, 'paper-link') : ''}${p.arxiv ? external(p.arxiv, `${icon('paper')}arXiv`, 'paper-link') : ''}${p.code ? external(p.code, `${icon('code')}${t.code}`, 'paper-link paper-link--code') : ''}</div></div>
           <p class="paper-desc">${text(p.description)}</p>
-          <div class="paper-links">${p.publication ? external(p.publication, `${icon('book')}${publicationLabel}`, 'paper-link') : ''}${p.arxiv ? external(p.arxiv, `${icon('paper')}arXiv`, 'paper-link') : ''}${p.code ? external(p.code, `${icon('code')}${t.code}`, 'paper-link') : ''}</div>
           <details class="paper-details"><summary>${t.details}</summary><p><strong>${t.technique}：</strong>${text(p.tech)}</p><p><strong>${t.result}：</strong>${text(p.result)}</p>${p.detailImage ? `<figure class="paper-method-figure"><a href="assets/papers/${escape(p.detailImage)}" target="_blank" rel="noopener" aria-label="${language === 'zh' ? '查看方法图原图' : 'View full-size method figure'}"><img src="assets/papers/${escape(p.detailImage)}" alt="${text(p.figureCaption)}" loading="lazy"></a><figcaption>${text(p.figureCaption)}</figcaption></figure>` : ''}</details>
         </div></article>`;
       }).join('')}</div>`;
@@ -488,7 +488,7 @@
   const navigation = performance.getEntriesByType('navigation')[0];
   const openAtExperience = window.matchMedia('(min-width: 851px)').matches
     && navigation?.type !== 'back_forward'
-    && (!initialHash || navigation?.type === 'reload');
+    && !initialHash;
   let visitorMoved = false;
   const recordMovement = () => { visitorMoved = true; };
   const movementKeys = new Set(['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' ']);
