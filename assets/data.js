@@ -321,30 +321,6 @@ window.DEBIN_DATA = {
     ],
     "experience": [
       {
-        "logo": "OX",
-        "institution": {
-          "zh": "牛津大学",
-          "en": "University of Oxford"
-        },
-        "role": {
-          "zh": "研究助理",
-          "en": "Research Assistant"
-        },
-        "period": "2027.01.01 – 2027.03.26",
-        "badge": {
-          "zh": "即将入职",
-          "en": "Incoming"
-        },
-        "location": {
-          "zh": "英国 · 牛津",
-          "en": "Oxford, UK"
-        },
-        "description": {
-          "zh": [],
-          "en": []
-        }
-      },
-      {
         "logo": "QM",
         "institution": {
           "zh": "伦敦玛丽女王大学",
