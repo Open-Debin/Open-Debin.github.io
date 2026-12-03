@@ -8,7 +8,7 @@
   --campus-separator: #c8a53a;
   --gold: #efdd9c; --gold-light: #efdd9c; --gold-border: #d6c9a4;
   --gold-fill: linear-gradient(125deg, #f8edc9, #efdd9c 48%, #f1e4b5);
-  --gold-metal-fill: linear-gradient(120deg, #f4e7bd 0%, #e4d098 28%, #fff5d6 48%, #efdd9c 65%, #dfc88d 100%);
+  --gold-metal-fill: linear-gradient(120deg, #fff3c8 0%, #f1dda0 25%, #fffbed 47%, #f8e8b5 66%, #edd799 100%);
   --gold-surface: linear-gradient(135deg, #171b23 0%, #24272c 48%, #11161e 100%);
   --purple: #8d87ce; --shadow: 0 5px 24px rgb(35 74 128 / 5%);
   --radius: 20px; --nav: #fff; --header-height: 76px;
@@ -620,12 +620,16 @@ html[lang="en"] .profile-names .profile-name { font-size: 26px; letter-spacing: 
 .news-scroll .news-item { padding-bottom: 22px; }
 
 /* Keep the theme toggle legible as a secondary navigation control. */
-.theme-switch { width: 38px; height: 38px; flex-shrink: 0; margin-left: 6px; background: #24364f; border: 1px solid #526682; color: #efdd9c; transition: background-color .15s ease, border-color .15s ease, color .15s ease; }
+.theme-switch { width: 38px; height: 38px; flex-shrink: 0; margin-left: 6px; background: linear-gradient(145deg, #3c5779, #273b57); border: 1px solid #637d9d; color: #f6df91; transition: background-color .15s ease, border-color .15s ease, color .15s ease; }
 .theme-switch svg { width: 21px; height: 21px; stroke-width: 2; }
-.theme-switch:hover { background: #192a42; border-color: #7185a0; color: #fff0b8; }
+.theme-switch svg path { fill: currentColor; }
+.theme-switch:hover { background: linear-gradient(145deg, #48678d, #304866); border-color: #839cba; color: #fff0b8; }
 .theme-switch:focus-visible { outline: 3px solid #8db9ff; outline-offset: 3px; }
-html[data-theme="dark"] .theme-switch { background: var(--gold-fill); border-color: var(--gold-border); color: #6c5525; }
-html[data-theme="dark"] .theme-switch:hover { background: #f8edc9; border-color: var(--gold); color: #51401d; }
+html[data-theme="dark"] .theme-switch { background: linear-gradient(145deg, #b7e2f5, #77b6dc); border-color: #a5d4ed; color: #a97408; }
+html[data-theme="dark"] .theme-switch svg { width: 26px; height: 26px; stroke: #a97408; stroke-width: 1.8; }
+html[data-theme="dark"] .theme-switch svg circle { fill: #ffda61; stroke: #b47f10; }
+html[data-theme="dark"] .theme-switch svg path { fill: none; stroke: #b47f10; }
+html[data-theme="dark"] .theme-switch:hover { background: linear-gradient(145deg, #ccecf9, #8bc6e6); border-color: #c2e6f7; color: #a97408; }
 @media (max-width: 650px) { .theme-switch { width: 36px; height: 36px; margin-left: 2px; } }
 
 /* Group language and CV access directly under the profile name. */
