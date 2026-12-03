@@ -687,6 +687,7 @@ html[data-theme="dark"] .visitor-small-regions text { fill: #f0ede8; stroke: #41
 
 /* Publication identity and resources share one wrapping information bar. */
 .paper-badges { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
-.paper-link--code { font-weight: 400; background: var(--accent-soft); border-color: var(--accent-soft); color: var(--accent); }
-.paper-link--code:hover { color: var(--accent); border-color: var(--accent); }
-html[data-theme="dark"] .paper-link--code { color: var(--accent); }
+.paper-link--code { font-weight: 400; background: #f1f3f5; border-color: #e5e7eb; color: #374151; }
+.paper-link--code:hover { color: #374151; background: #e5e7eb; border-color: #9ca3af; }
+html[data-theme="dark"] .paper-link--code { color: #e5e7eb; background: #424a56; border-color: #66707e; }
+html[data-theme="dark"] .paper-link--code:hover { color: #f3f4f6; background: #505a68; border-color: #9ca3af; }
