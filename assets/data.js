@@ -87,7 +87,7 @@ window.DEBIN_DATA = {
     "research": [
       {
         "category": "generation",
-        "icon": "spark",
+        "icon": "image",
         "title": {
           "zh": "生成式人工智能",
           "en": "Generative AI"

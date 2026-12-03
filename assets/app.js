@@ -77,6 +77,8 @@
     language: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a17 17 0 0 1 0 18 17 17 0 0 1 0-18Z"/>',
     user: '<circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/>',
     spark: '<path d="m12 3 2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4L12 3Z"/><path d="m20 2 .5 1.5L22 4l-1.5.5L20 6l-.5-1.5L18 4l1.5-.5L20 2Z"/>',
+    image: '<rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="1.5"/><path d="m3 17 5-5 4 4 4-6 5 7"/>',
+    compass: '<circle cx="12" cy="12" r="9"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5L16 8Z"/>',
     chart: '<path d="M4 3v17h17M8 15l4-5 4 2 5-7"/><path d="M17 5h4v4"/>',
     layers: '<path d="m12 3 10 5-10 5L2 8l10-5ZM2 12l10 5 10-5M2 16l10 5 10-5"/>',
     news: '<path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4M12 2V1"/>',
@@ -199,7 +201,7 @@
   }
 
   function renderResearch() {
-    document.querySelector('#research').innerHTML = `${heading('research', 'research', 'spark')}<div class="research-grid">${profile.research.map(item => `
+    document.querySelector('#research').innerHTML = `${heading('research', 'research', 'compass')}<div class="research-grid">${profile.research.map(item => `
       <article class="research-item">${icon(item.icon)}<h3>${text(item.title)}</h3><p>${text(item.text)}</p>
       <div class="tag-row">${item.tags.map(tag => `<span class="tag">${escape(tag)}</span>`).join('')}</div>
       <button class="research-link" type="button" data-research="${escape(item.category)}">${strings[language].viewResearch}</button></article>`).join('')}</div>`;
