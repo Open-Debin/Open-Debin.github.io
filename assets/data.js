@@ -29,7 +29,7 @@ window.DEBIN_DATA = {
         "en": "I am a Computer Science PhD candidate at Queen Mary University of London, researching computer vision and image generation. My earlier work covered multimodal affective understanding and facial animation."
       },
       {
-        "zh": "我具备独立开展科研的能力。博士期间自主确定研究方向、规划研究主线，提出并主导三个博士研究课题，涵盖各项目的构思、方法设计、算法实现、实验设计与验证及进度管理；主动为各项目寻找合作者。博士阶段第一作者论文主要由本人撰写与修改。",
+        "zh": "我具备独立开展科研的能力。博士期间自主规划研究方向与研究主线，提出并主导三个围绕生成模型多样性的课题，主动寻找合作者，并负责方法设计、算法实现、实验设计与验证及进度管理。博士阶段第一作者论文主要由本人撰写与修改。",
         "en": "During my PhD, I proposed and led three projects on controlling, enhancing and evaluating diversity in generative models. I shaped the overall research programme, initiated collaborations for each project, and led method development, experimental evaluation and manuscript preparation."
       },
       {
