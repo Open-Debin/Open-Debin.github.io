@@ -30,7 +30,7 @@ window.DEBIN_DATA = {
       },
       {
         "zh": "我具备独立开展科研的能力。博士期间自主确定研究方向、规划研究主线，提出并主导三个博士研究课题，涵盖各项目的构思、方法设计、算法实现、实验设计与验证及进度管理；主动为各项目寻找合作者。博士阶段第一作者论文主要由本人撰写与修改。",
-        "en": "I have developed the ability to conduct independent research. I defined my PhD research direction and programme, proposed and led three projects, and proactively sought collaborators for each. I led their conception, method design, implementation, experimental design and validation, and progress management, and primarily wrote and revised my first-author PhD papers."
+        "en": "During my PhD, I proposed and led three projects on controlling, enhancing and evaluating diversity in generative models. I shaped the overall research programme, initiated collaborations for each project, and led method development, experimental evaluation and manuscript preparation."
       },
       {
         "zh": "我具备全英文环境下的工作能力，拥有四年英语工作经历。在覆盖12个国家的欧洲地平线 RAIDO 项目中，以英语开展日常协作，并代表 QMUL 在项目年度全体会议上汇报研究进展；同时具有四年英文课程助教经历，用英语解答国际学生问题。",
