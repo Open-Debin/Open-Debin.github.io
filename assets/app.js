@@ -188,7 +188,7 @@
     const aboutParagraph = item => {
       let body = text(item);
       const emphases = language === 'zh'
-        ? ['具备独立开展科研的能力', '具备全英文环境下的工作能力']
+        ? ['具备独立开展科研的能力', '具备全英文环境下的科研、协作与教学能力']
         : ['I have developed the ability to conduct independent research.', 'I work effectively in English'];
       emphases.forEach(phrase => { body = body.replace(phrase, `<strong>${phrase}</strong>`); });
       body = body.replace('RAIDO', '<a href="https://raido-project.eu/consortium/" target="_blank" rel="noopener noreferrer">RAIDO</a>');
